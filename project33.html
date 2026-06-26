@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Membership Management System</title>
+    <link rel="stylesheet" href="project33.css">
+</head>
+<body>
+
+<header>
+    <h1>🏋️ Gym Membership Management System</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Add New Member</h2>
+
+        <form id="memberForm">
+
+            <input type="text" id="name" placeholder="Full Name" required>
+
+            <input type="number" id="age" placeholder="Age" required>
+
+            <input type="text" id="phone" placeholder="Phone Number" required>
+
+            <input type="email" id="email" placeholder="Email" required>
+
+            <select id="plan" required>
+                <option value="">Membership Plan</option>
+                <option>Monthly</option>
+                <option>Quarterly</option>
+                <option>Yearly</option>
+            </select>
+
+            <input type="date" id="joiningDate" required>
+
+            <button type="submit">Add Member</button>
+
+        </form>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Members List</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Plan</th>
+                    <th>Join Date</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+
+            <tbody id="memberTable"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="project33.js"></script>
+
+</body>
+</html>
